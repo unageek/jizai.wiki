@@ -1,0 +1,93 @@
+<table>
+  <tr>
+    <th>Data points</th>
+    <th>Prediction points</th>
+    <th>Polatory</th>
+    <th>gstat</th>
+  </tr>
+  <tr>
+    <th rowspan="4">1k</th>
+    <th>1k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>10k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>100k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>1M</th>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th rowspan="4">10k</th>
+    <th>1k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>10k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>100k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>1M</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th rowspan="4">100k</th>
+    <th>1k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>10k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>100k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>1M</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th rowspan="4">1M</th>
+    <th>1k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>10k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>100k</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>1M</th>
+    <td></td>
+    <td></td>
+  </tr>
+<table>
