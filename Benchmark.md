@@ -104,7 +104,7 @@ Time is measured for a single run. Time shown below are in seconds.
   </tr>
   <tr>
     <th>100k</th>
-    <td>385</td>
+    <td></td>
     <td></td>
     <td>N/A<sup>2</sup></td>
   </tr>
