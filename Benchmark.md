@@ -6,6 +6,7 @@ Environment:
 CPU: Intel(R) Core(TM) i7 6700 CPU @ 3.40GHz
 RAM: 16 GiB
 OS: Ubuntu 16.04 / Windows 10 (Bash on Windows)
+GCC version: 5.4.0
 R version: 3.4.2
 gstat version: 1.1.5
 ```
