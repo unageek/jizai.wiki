@@ -16,64 +16,64 @@ Time is measured for a single run. Time shown below are wall-clock time in secon
   <tr>
     <th rowspan="4">1k</th>
     <th>1k</th>
-    <td></td>
+    <td>4</td>
     <td>2</td>
   </tr>
   <tr>
     <th>10k</th>
-    <td></td>
+    <td>4</td>
     <td>10</td>
   </tr>
   <tr>
     <th>100k</th>
-    <td></td>
+    <td>4</td>
     <td>89</td>
   </tr>
   <tr>
     <th>1M</th>
-    <td></td>
+    <td>7</td>
     <td>883</td>
   </tr>
   <tr>
     <th rowspan="4">10k</th>
     <th>1k</th>
-    <td></td>
+    <td>23</td>
     <td>326</td>
   </tr>
   <tr>
     <th>10k</th>
-    <td></td>
+    <td>23</td>
     <td>N/A<sup>1</sup></td>
   </tr>
   <tr>
     <th>100k</th>
-    <td></td>
+    <td>24</td>
     <td>N/A<sup>1</sup></td>
   </tr>
   <tr>
     <th>1M</th>
-    <td></td>
+    <td>27</td>
     <td>N/A<sup>1</sup></td>
   </tr>
   <tr>
     <th rowspan="4">100k</th>
     <th>1k</th>
-    <td></td>
+    <td>69</td>
     <td>N/A<sup>2</sup></td>
   </tr>
   <tr>
     <th>10k</th>
-    <td></td>
+    <td>71</td>
     <td>N/A<sup>2</sup></td>
   </tr>
   <tr>
     <th>100k</th>
-    <td></td>
+    <td>75</td>
     <td>N/A<sup>2</sup></td>
   </tr>
   <tr>
     <th>1M</th>
-    <td></td>
+    <td>78</td>
     <td>N/A<sup>2</sup></td>
   </tr>
   <tr>
