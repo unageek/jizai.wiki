@@ -1,7 +1,7 @@
 ## On Ubuntu
 
 ```bash
-cd ~/polatory/build/vcpkg
+cd ~/vcpkg
 git pull
 ./bootstrap-vcpkg.bat
 ./vcpkg update
@@ -12,7 +12,7 @@ git pull
 ## On Windows
 
 ```bat
-cd /d %userprofile%\polatory\build\vcpkg
+cd /d C:\vcpkg
 git pull
 bootstrap-vcpkg.bat
 vcpkg update
