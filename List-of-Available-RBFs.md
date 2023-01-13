@@ -1,5 +1,3 @@
-# List of Available RBFs
-
 In the following definitions, all scaling parameters are fixed to 1.
 
 
