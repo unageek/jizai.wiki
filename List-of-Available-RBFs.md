@@ -14,7 +14,7 @@ $$
  \end{cases}
 $$
 
-$ϕ_\text{bh2}(‖⋅‖)$ is conditionally positive definite of order 2 on every $ℝ^d$. Thus the interpolant requires the polynomial part of degree ≥ 1.
+$ϕ_\text{bh2}(‖⋅‖)$ is conditionally positive definite of order 2 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 1.
 
 ### `biharmonic3d`
 
@@ -24,7 +24,15 @@ $$
 ϕ_\text{bh3}(r) = -r.
 $$
 
-$ϕ_\text{bh3}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus the interpolant requires the polynomial part of degree ≥ 0.
+$ϕ_\text{bh3}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 0.
+
+### `multiquadric1`
+
+$$
+ϕ_\text{mq1}(r) = -\sqrt{r^2 + c^2}.
+$$
+
+$ϕ_\text{mq1}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 0.
 
 
 ## Covariance functions
