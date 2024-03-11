@@ -1,4 +1,4 @@
-Polatory can perform kriging prediction using RBF interpolation, known as _dual kriging_. Dual kriging solves the same problem as kriging but in a far more efficient way, and both methods should produce the same results. Here is the correspondence between the terminologies of the both worlds:
+Polatory can perform kriging prediction using RBF interpolation, known as _dual kriging_. Dual kriging solves the same problem as kriging but in a far more efficient way, and both methods should produce the same results. Here is the correspondence between the concepts of the both worlds:
 
 | Kriging                                      | RBF interpolation                                               |
 | -------------------------------------------- | --------------------------------------------------------------- |
@@ -8,7 +8,7 @@ Polatory can perform kriging prediction using RBF interpolation, known as _dual 
 | Nugget effect model                          | Smoothing                                                       |
 | Simple kriging                               | Interpolant with no polynomial                                  |
 | Ordinary kriging                             | Interpolant with a polynomial of degree 0                       |
-| Universal kriging                            | Interpolant with a polynomial of degree ≥ 1                     |
+| Universal kriging with polynomial trend      | Interpolant with a polynomial of degree ≥ 1                     |
 | Weights                                      | (Not computed)                                                  |
 | Kriging variance                             | (Not computed)                                                  |
 
