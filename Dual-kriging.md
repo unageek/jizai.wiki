@@ -13,3 +13,7 @@ Polatory can perform kriging prediction using RBF interpolation, known as _dual 
 | Kriging variance                             | (Not computed)                                                  |
 
 For the list of available (generalized) covariance functions, see [List of basic functions](List-of-basic-functions).
+
+## References
+
+1. J. Chilès and P. Delfiner, Geostatistics: Modeling Spatial Uncertainty, Wiley Series in Probability and Statistics (2012). https://doi.org/10.1002/9781118136188
