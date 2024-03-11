@@ -50,24 +50,31 @@ $$
 $ϕ_\mathtt{th3}(‖⋅‖)$ is conditionally positive definite of order 2 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 1.
 
 
-
 ## Generalized multiquadrics
-
-### `multiquadric1`
-
-$$
-ϕ_\mathtt{mq1}(r) = -\sqrt{r^2 + c^2}.
-$$
-
-$ϕ_\mathtt{mq1}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 0.
 
 ### `inverse_multiquadric1`
 
 $$
-ϕ_\mathtt{imq1}(r) = \frac{1}{\sqrt{r^2 + c^2}}.
+ϕ_\mathtt{imq1}(r) = (r^2 + c^2)^{-1/2}.
 $$
 
 $ϕ_\mathtt{imq1}(‖⋅‖)$ is positive definite on every $ℝ^d$.
+
+### `multiquadric1`
+
+$$
+ϕ_\mathtt{mq1}(r) = -(r^2 + c^2)^{1/2}.
+$$
+
+$ϕ_\mathtt{mq1}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 0.
+
+### `multiquadric3`
+
+$$
+ϕ_\mathtt{mq3}(r) = (r^2 + c^2)^{3/2}.
+$$
+
+$ϕ_\mathtt{mq3}(‖⋅‖)$ is conditionally positive definite of order 2 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 1.
 
 
 ## Covariance functions
