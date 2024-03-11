@@ -79,71 +79,44 @@ $ϕ_\mathtt{mq3}(‖⋅‖)$ is conditionally positive definite of order 2 on ev
 
 ## Covariance functions
 
+### `cov_cauchy{3,5,7,9}`
+
+The Cauchy model of order $α = 3, 5, 7, 9$.
+
+$$
+C_\mathtt{caα}(r) = (1 + a r^2)^{-α/2}.
+$$
+
+The parameter $a$ is chosen so that $C_\mathtt{caα}(1) ≈ 0.0442$.
+
+$C_\mathtt{caα}(‖⋅‖)$ is positive definite on every $ℝ^d$.
+
 ### `cov_exponential`
 
 The exponential model.
 
 $$
-C_\mathtt{exp}(r) = \exp(-r).
+C_\mathtt{exp}(r) = \exp(-3r).
 $$
 
 $C_\mathtt{exp}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
-### `cov_spheroidal3`
+### `cov_spheroidal{3,5,7,9}`
 
-The spheroidal model of order 3.
+The spheroidal model of order $α = 3, 5, 7, 9$.
 
 $$
-C_\mathtt{sp3}(r) = \begin{cases}
-  1 - ar & \text{if }r ≤ r_0, \\
-  b (1 + c r^2)^{-3/2} & \text{otherwise}.
+C_\mathtt{spα}(r) = \begin{cases}
+  1 - a r & \text{if }r ≤ r_0, \\
+  b (1 + c r^2)^{-α/2} & \text{otherwise}.
  \end{cases}
 $$
 
-Parameters $r_0$, $a$, $b$ and $c$ are chosen so that the function will be smooth and $C_\mathtt{sp3}(1) ≈ 0.037$.
+The parameters $r_0$, $a$, $b$ and $c$ are chosen so that the function is smooth and $C_\mathtt{spα}(1) ≈ 0.0373$.
 
-$C_\mathtt{sp3}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$, at least (checked numerically).
+$C_\mathtt{spα}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$, at least (checked numerically).
 
-The spheroidal model is a piecewise function consists of the linear and the Cauchy models. It resembles to the spherical model while has smoother shape ( $C_\mathtt{sp*}(r)$ is of class $C^2$ on $(0, ∞)$ ). However, it does not have a geometrical interpretation as the spherical model. See [this article](https://www.seequent.com/the-spheroidal-family-of-variograms-explained/) for details.
-
-### `cov_spheroidal5`
-
-The spheroidal model of order 5.
-
-$$
-C_\mathtt{sp5}(r) = \begin{cases}
-  1 - ar & \text{if }r ≤ r_0, \\
-  b (1 + c r^2)^{-5/2} & \text{otherwise}.
- \end{cases}
-$$
-
-$C_\mathtt{sp5}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$, at least (checked numerically).
-
-### `cov_spheroidal7`
-
-The spheroidal model of order 7.
-
-$$
-C_\mathtt{sp7}(r) = \begin{cases}
-  1 - ar & \text{if }r ≤ r_0, \\
-  b (1 + c r^2)^{-7/2} & \text{otherwise}.
- \end{cases}
-$$
-
-$C_\mathtt{sp7}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$, at least (checked numerically).
-
-### `cov_spheroidal9`
-
-The spheroidal model of order 9.
-
-$$
-C_\mathtt{sp9}(r) = \begin{cases}
-  1 - ar & \text{if }r ≤ r_0, \\
-  b (1 + c r^2)^{-9/2} & \text{otherwise}.
- \end{cases}
-$$
-
-$C_\mathtt{sp9}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$, at least (checked numerically).
+The spheroidal model is a piecewise function consists of the linear and the Cauchy models. It resembles to the spherical model while has smoother shape ( $C_\mathtt{spα}(r)$ is of class $C^2$ on $(0, ∞)$ ). However, it does not have a geometrical interpretation as the spherical model does. See [this article](https://www.seequent.com/the-spheroidal-family-of-variograms-explained/) for details.
 
 
 ## The nugget effect model
