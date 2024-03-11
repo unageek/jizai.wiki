@@ -1,7 +1,7 @@
 In the following definitions, all scaling parameters are fixed to 1.
 
 
-## Polyharmonic splines
+## [Polyharmonic splines](https://en.wikipedia.org/wiki/Polyharmonic_spline)
 
 ### `biharmonic2d`
 
