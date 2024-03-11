@@ -101,6 +101,16 @@ $$
 
 $C_\mathtt{exp}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
+### `cov_gaussian`
+
+The Gaussian model.
+
+$$
+C_\mathtt{gau}(r) = \exp(-3r^2).
+$$
+
+$C_\mathtt{gau}(‖⋅‖)$ is positive definite on every $ℝ^d$.
+
 ### `cov_spheroidal{3,5,7,9}`
 
 The spheroidal model of order $α = 3, 5, 7, 9$.
