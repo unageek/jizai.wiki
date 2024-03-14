@@ -91,6 +91,17 @@ The parameter $a$ is chosen so that $C_\mathtt{caα}(1) ≈ 0.0442$.
 
 $C_\mathtt{caα}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
+### `cov_cubic`
+
+$$
+C_\mathtt{cub}(r) = \begin{cases}
+  1 - 7 r^2 + \frac{35}{4} r^3 - \frac{7}{2} r^5 + \frac{3}{4} r^7 & \text{if }r ≤ 1, \\
+  0 & \text{otherwise}.
+ \end{cases}
+$$
+
+$C_\mathtt{cub}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$.
+
 ### `cov_exponential`
 
 The exponential model.
@@ -110,6 +121,17 @@ C_\mathtt{gau}(r) = \exp(-3r^2).
 $$
 
 $C_\mathtt{gau}(‖⋅‖)$ is positive definite on every $ℝ^d$.
+
+### `cov_spherical`
+
+$$
+C_\mathtt{sph}(r) = \begin{cases}
+  1 - \frac{3}{2} r + \frac{1}{2} r^3 & \text{if }r ≤ 1, \\
+  0 & \text{otherwise}.
+ \end{cases}
+$$
+
+$C_\mathtt{sph}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$.
 
 ### `cov_spheroidal{3,5,7,9}`
 
