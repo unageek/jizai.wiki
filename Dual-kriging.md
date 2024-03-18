@@ -5,7 +5,7 @@ Polatory can perform kriging prediction using RBF interpolation, known as _dual 
 | Prediction                                   | Interpolation (fitting + evaluation)                            |
 | Covariance function                          | Positive definite basic function                                |
 | Generalized covariance function of order _k_ | Conditionally positive definite basic function of order _k_ + 1 |
-| Nugget effect model                          | Smoothing                                                       |
+| Nugget effect model                          | Regularization/smoothing                                        |
 | Simple kriging                               | Interpolant with no polynomial                                  |
 | Ordinary kriging                             | Interpolant with a polynomial of degree 0                       |
 | Universal kriging with polynomial trend      | Interpolant with a polynomial of degree ≥ 1                     |
