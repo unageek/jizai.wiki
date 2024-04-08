@@ -36,7 +36,7 @@ flowchart TD
     interpolant --> eval
     eval-points --> eval
     eval --> interpolated-data
-    interpolant --> isosurf
+    interpolant --3D-only--> isosurf
     isosurf --> isosurface
     end
 ```
