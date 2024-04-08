@@ -46,7 +46,7 @@ flowchart TD
     fitted-model --> show-model
     end
 
-    subgraph "prediction"
+    subgraph "Prediction"
     filtered-data --> fit
     fitted-model --> fit
     fit --> interpolant
