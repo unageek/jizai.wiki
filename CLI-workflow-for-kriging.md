@@ -24,18 +24,18 @@ flowchart TD
     unique[<code>unique --dim d</code>]
     variogram[<code>variogram --dim d</code>]
 
-    subgraph "Data Preparation"
+    subgraph "Data preparation"
     data --> unique
     unique --> filtered-data
     end
 
-    subgraph "Variogram Calculation"
+    subgraph "Variogram calculation"
     filtered-data --> variogram
     variogram --> emp-variog
     emp-variog --> show-variog
     end
 
-    subgraph "Model Selection and Evaluation"
+    subgraph "Model selection and evaluation"
     create-model --> model
     emp-variog --> fit-model
     model --> fit-model
@@ -46,7 +46,7 @@ flowchart TD
     fitted-model --> show-model
     end
 
-    subgraph "Prediction"
+    subgraph "prediction"
     filtered-data --> fit
     fitted-model --> fit
     fit --> interpolant
