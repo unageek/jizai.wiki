@@ -1,0 +1,3 @@
+- [CLI workflow for surface reconstruction](https://github.com/polatory/polatory/wiki/CLI-workflow-for-surface-reconstruction)
+- [CLI workflow for scattered data interpolation](https://github.com/polatory/polatory/wiki/CLI-workflow-for-scattered-data-interpolation)
+- [CLI workflow for kriging](https://github.com/polatory/polatory/wiki/CLI-workflow-for-kriging)
