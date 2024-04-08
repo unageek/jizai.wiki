@@ -53,7 +53,7 @@ flowchart TD
     eval-points --> eval
     interpolant --> eval
     eval --> data-pred
-    interpolant --> isosurf
+    interpolant --3D-only--> isosurf
     isosurf --> isosurface
     end
 ```
