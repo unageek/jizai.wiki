@@ -24,7 +24,7 @@
 ## macOS
 
 > [!IMPORTANT]
-> Build fails if you use Clang 17 with **XCode 15** or later. As a workaround, you need to install **XCode 14.3.1**. You can keep both versions of XCode side-by-side just by renaming one of them.
+> Build fails if you use Clang 17 with **XCode 15** or later. To workaround the issue, you need to install **XCode 14.3.1**. You can keep both versions of XCode just by renaming one of them.
 
 - XCode 14.3.1
 
