@@ -1,0 +1,54 @@
+> [!NOTE]
+> On all platforms, Clang 17 is recommended. Clang 15 and 16 are known to segfault while building.
+
+## Windows
+
+- [Visual Studio 2022](https://visualstudio.microsoft.com/) (17.9 or later)
+
+  Under **Workloads**, select the following item:
+
+  - **Desktop & Mobile**
+
+    - **Desktop development with C++**
+
+  Under **Individual components**, select the following items:
+
+  - **Code tools**
+
+    - **Git for Windows**
+
+  - **Compilers, build tools, and runtimes**
+
+    - **C++ Clang Compiler for Windows (17.0.3)**
+
+## macOS
+
+- Command Line Tools for Xcode
+
+  ```bash
+  xcode-select --install
+  ```
+
+- [Homebrew](https://brew.sh/)
+
+- Clang 17 and build tools
+
+  ```bash
+  brew install cmake llvm ninja
+  ```
+
+## Ubuntu
+
+- Build tools
+
+  ```bash
+  sudo apt install build-essential cmake curl git ninja-build pkg-config unzip
+  ```
+
+- [Clang 17](https://apt.llvm.org/)
+
+  ```bash
+  wget https://apt.llvm.org/llvm.sh
+  chmod +x llvm.sh
+  sudo ./llvm.sh 17 all
+  ```
