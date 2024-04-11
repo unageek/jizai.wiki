@@ -23,10 +23,17 @@
 
 ## macOS
 
-- Command Line Tools for Xcode
+> [!IMPORTANT]
+> Build fails if you use Clang 17 with **XCode 15** or later. As a workaround you need to install **XCode 14.3.1**. You can keep both versions of XCode side-by-side just by renaming one of them.
+
+- XCode 14.3.1
+
+  Download XCode 14.3.1 from the [Apple Developer website](https://developer.apple.com/download/all/) (login required) and rename it to `XCode 14.3.1.app`, then move it under the `Applications` folder. Although the app itself does not launch on macOS Sonoma, its command line developer tools just work fine.
+
+  Activate command line developer tools in XCode 14.3.1:
 
   ```bash
-  xcode-select --install
+  sudo xcode-select --switch "/Applications/Xcode 14.3.1.app/Contents/Developer"
   ```
 
 - [Homebrew](https://brew.sh/)
