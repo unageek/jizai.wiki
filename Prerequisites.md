@@ -1,5 +1,5 @@
 > [!NOTE]
-> On all platforms, Clang 17 is recommended. Clang 15 and 16 are known to segfault while building.
+> On all platforms, Clang 17 is recommended. Clang 15 and 16 are known to crash while building Polatory.
 
 ## Windows
 
