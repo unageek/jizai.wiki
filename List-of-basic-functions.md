@@ -79,18 +79,6 @@ $ϕ_\mathtt{mq3}(‖⋅‖)$ is conditionally positive definite of order 2 on ev
 
 ## Covariance functions
 
-### `cov_cauchy{3,5,7,9}`
-
-The Cauchy model of order $α = 3, 5, 7, 9$.
-
-$$
-C_\mathtt{caα}(r) = (1 + a r^2)^{-α/2}.
-$$
-
-The parameter $a$ is chosen so that $C_\mathtt{caα}(1) ≈ 0.0442$.
-
-$C_\mathtt{caα}(‖⋅‖)$ is positive definite on every $ℝ^d$.
-
 ### `cov_cubic`
 
 $$
@@ -121,6 +109,18 @@ C_\mathtt{gau}(r) = \exp(-3r^2).
 $$
 
 $C_\mathtt{gau}(‖⋅‖)$ is positive definite on every $ℝ^d$.
+
+### `cov_generalized_cauchy{3,5,7,9}`
+
+The generalized Cauchy model of order $α = 3, 5, 7, 9$.
+
+$$
+C_\mathtt{gcα}(r) = (1 + a r^2)^{-α/2}.
+$$
+
+The parameter $a$ is chosen so that $C_\mathtt{gcα}(1) ≈ 0.0442$.
+
+$C_\mathtt{gcα}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
 ### `cov_spherical`
 
