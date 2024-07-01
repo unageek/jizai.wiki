@@ -1,5 +1,5 @@
 > [!NOTE]
-> Polatory requires a C++ compiler that supports C++20 and OpenMP 5.0. Clang 17 is recommended on all platforms. **Clang 15 and 16 are known to crash** while building Polatory.
+> Polatory requires a C++ compiler that supports C++20 and OpenMP 5.0. Clang 17 or later is recommended on all platforms. **Clang 15 and 16 are known to crash** while building Polatory.
 
 ## Windows
 
@@ -27,7 +27,7 @@
 
 - [Homebrew](https://brew.sh/)
 
-- Clang 17 and build tools
+- Clang and build tools
 
   ```bash
   brew install cmake llvm ninja
