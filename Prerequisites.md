@@ -38,5 +38,5 @@
 - Build tools
 
   ```bash
-  sudo apt install build-essential clang cmake curl git ninja-build pkg-config unzip
+  sudo apt install build-essential clang cmake curl git ninja-build pkg-config unzip zip
   ```
