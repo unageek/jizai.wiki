@@ -35,7 +35,7 @@ flowchart TD
     normals-to-sdf --> sdf-data
     sdf-data --> fit
     create-model --> model
-    model --> fit
+    model --(optional)--> fit
     fit --> interpolant
     interpolant --> isosurf
     isosurf --> surface
@@ -44,7 +44,7 @@ flowchart TD
     subgraph "2.5D workflow"
     filtered-points --> fit-2d
     create-model-2d --> model-2d
-    model-2d --> fit-2d
+    model-2d --(optional)--> fit-2d
     fit-2d --> interpolant-2d
     interpolant-2d --> surf-25d
     surf-25d --> surface-25d
