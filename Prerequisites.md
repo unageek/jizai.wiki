@@ -20,6 +20,7 @@
   - **Compilers, build tools, and runtimes**
 
     - **C++ Clang Compiler for Windows (17.0.3)**
+    - **MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.39-17.9)**
 
 ## macOS Ventura
 
