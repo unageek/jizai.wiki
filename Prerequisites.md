@@ -38,13 +38,5 @@
 - Build tools
 
   ```bash
-  sudo apt install build-essential cmake curl git ninja-build pkg-config unzip
-  ```
-
-- [Clang 17](https://apt.llvm.org/)
-
-  ```bash
-  wget https://apt.llvm.org/llvm.sh
-  chmod +x llvm.sh
-  sudo ./llvm.sh 17 all
+  sudo apt install build-essential clang cmake curl git ninja-build pkg-config unzip
   ```
