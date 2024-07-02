@@ -31,7 +31,7 @@ flowchart TD
     filtered-data --> fit
     filtered-grad-data --> fit
     create-model --> model
-    model --> fit
+    model --(optional)--> fit
     fit --> interpolant
     interpolant --> eval
     eval-points --> eval
