@@ -3,7 +3,7 @@ In the following definitions, all scaling parameters are fixed to 1.
 
 ## [Polyharmonic splines](https://en.wikipedia.org/wiki/Polyharmonic_spline)
 
-### `biharmonic2d`
+### `Biharmonic2D`
 
 The basic function for biharmonic spline interpolation of 2D data. It can also be used for interpolation of any dimensional data.
 
@@ -16,7 +16,7 @@ $$
 
 $ϕ_\mathtt{bh2}(‖⋅‖)$ is conditionally positive definite of order 2 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 1.
 
-### `biharmonic3d`
+### `Biharmonic3D`
 
 The basic function for biharmonic spline interpolation of 3D data. It can also be used for interpolation of any dimensional data.
 
@@ -26,7 +26,7 @@ $$
 
 $ϕ_\mathtt{bh3}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 0.
 
-### `triharmonic2d`
+### `Triharmonic2D`
 
 The basic function for triharmonic spline interpolation of 2D data. It can also be used for interpolation of any dimensional data.
 
@@ -39,7 +39,7 @@ $$
 
 $ϕ_\mathtt{th2}(‖⋅‖)$ is conditionally positive definite of order 3 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 2.
 
-### `triharmonic3d`
+### `Triharmonic3D`
 
 The basic function for triharmonic spline interpolation of 3D data. It can also be used for interpolation of any dimensional data.
 
@@ -52,7 +52,7 @@ $ϕ_\mathtt{th3}(‖⋅‖)$ is conditionally positive definite of order 2 on ev
 
 ## Generalized multiquadrics
 
-### `inverse_multiquadric1`
+### `InverseMultiquadric1`
 
 $$
 ϕ_\mathtt{imq1}(r) = (r^2 + c^2)^{-1/2}.
@@ -60,7 +60,7 @@ $$
 
 $ϕ_\mathtt{imq1}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
-### `multiquadric1`
+### `Multiquadric1`
 
 $$
 ϕ_\mathtt{mq1}(r) = -(r^2 + c^2)^{1/2}.
@@ -68,7 +68,7 @@ $$
 
 $ϕ_\mathtt{mq1}(‖⋅‖)$ is conditionally positive definite of order 1 on every $ℝ^d$. Thus, the interpolant requires the polynomial part of degree ≥ 0.
 
-### `multiquadric3`
+### `Multiquadric3`
 
 $$
 ϕ_\mathtt{mq3}(r) = (r^2 + c^2)^{3/2}.
@@ -79,7 +79,7 @@ $ϕ_\mathtt{mq3}(‖⋅‖)$ is conditionally positive definite of order 2 on ev
 
 ## Covariance functions
 
-### `cov_cubic`
+### `CovCubic`
 
 $$
 C_\mathtt{cub}(r) = \begin{cases}
@@ -90,7 +90,7 @@ $$
 
 $C_\mathtt{cub}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$.
 
-### `cov_exponential`
+### `CovExponential`
 
 The exponential model.
 
@@ -100,7 +100,7 @@ $$
 
 $C_\mathtt{exp}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
-### `cov_gaussian`
+### `CovGaussian`
 
 The Gaussian model.
 
@@ -110,7 +110,7 @@ $$
 
 $C_\mathtt{gau}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
-### `cov_generalized_cauchy{3,5,7,9}`
+### `CovGeneralizedCauchy{3,5,7,9}`
 
 The generalized Cauchy model of order $α = 3, 5, 7, 9$.
 
@@ -122,7 +122,7 @@ The parameter $a$ is chosen so that $C_\mathtt{gcα}(1) ≈ 0.0442$.
 
 $C_\mathtt{gcα}(‖⋅‖)$ is positive definite on every $ℝ^d$.
 
-### `cov_spherical`
+### `CovSpherical`
 
 $$
 C_\mathtt{sph}(r) = \begin{cases}
@@ -133,7 +133,7 @@ $$
 
 $C_\mathtt{sph}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 3$.
 
-### `cov_spheroidal{3,5,7,9}`
+### `CovSpheroidal{3,5,7,9}`
 
 The spheroidal model of order $α = 3, 5, 7, 9$.
 
