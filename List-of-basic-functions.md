@@ -153,7 +153,7 @@ The spheroidal model is a piecewise function consists of the linear and the Cauc
 
 ## The nugget effect model
 
-The nugget effect model is not implemented as an RBF. Instead, you can combine it with any other RBFs by calling the function `model::set_nugget`. The nugget effect model is included in fitting but excluded from evaluation to keep the interpolant continuous.
+The nugget effect model is not implemented as an RBF. Instead, you can combine it with any other RBFs by calling the function `Model::set_nugget`. The nugget effect model is included in fitting but excluded from evaluation to keep the interpolant continuous.
 
 $$
 C_\mathtt{nug}(r) = \begin{cases}
