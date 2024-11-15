@@ -31,7 +31,7 @@
 - Clang and build tools
 
   ```bash
-  brew install cmake llvm@18 ninja
+  brew install cmake libomp llvm@18 ninja
   ```
 
 ## Ubuntu 24.04 LTS
