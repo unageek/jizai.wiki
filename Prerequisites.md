@@ -3,7 +3,7 @@
 
 ## Windows 10/11
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/) (17.9 or later)
+- [Visual Studio 2022](https://visualstudio.microsoft.com/) (17.12 or later)
 
   Under **Workloads**, select the following item:
 
@@ -19,19 +19,19 @@
 
   - **Compilers, build tools, and runtimes**
 
-    - **C++ Clang Compiler for Windows (17.0.3)**
-    - **MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.39-17.9)**
+    - **C++ Clang Compiler for Windows (18.1.8)**
+    - **MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)**
 
-## macOS Sonoma
+## macOS Sequoia
 
-- XCode 15
+- XCode 16
 
 - [Homebrew](https://brew.sh/)
 
 - Clang and build tools
 
   ```bash
-  brew install cmake llvm ninja
+  brew install cmake llvm@18 ninja
   ```
 
 ## Ubuntu 24.04 LTS
