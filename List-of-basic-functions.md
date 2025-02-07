@@ -146,7 +146,7 @@ $$
 
 The parameters $r_0$, $a$, $b$ and $c$ are chosen so that the function is smooth and $C_\mathtt{spα}(1) ≈ 0.0373$.
 
-$C_\mathtt{spα}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 4$, at least (checked numerically).
+$C_\mathtt{spα}(‖⋅‖)$ is positive definite on $ℝ^d$ up to $d = 4$, according to a numerical analysis.
 
 The spheroidal model is a piecewise function consists of the linear and the Cauchy models. It resembles to the spherical model while has smoother shape ( $C_\mathtt{spα}(r)$ is of class $C^2$ on $(0, ∞)$ ). However, it does not have a geometrical interpretation as the spherical model does. See [this article](https://www.seequent.com/the-spheroidal-family-of-variograms-explained/) for details.
 
