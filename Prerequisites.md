@@ -3,7 +3,7 @@
 
 ## Windows 10/11
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/) (17.12 or later)
+- [Visual Studio 2022](https://visualstudio.microsoft.com/) (Tested with 17.14.13)
 
   Under **Workloads**, select the following item:
 
@@ -19,8 +19,7 @@
 
   - **Compilers, build tools, and runtimes**
 
-    - **C++ Clang Compiler for Windows (18.1.8)**
-    - **MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)**
+    - **C++ Clang Compiler for Windows (19.1.5)**
 
 ## macOS Sequoia
 
