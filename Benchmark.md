@@ -24,135 +24,135 @@ August 23, 2026
     <th align="center">Total</th>
   </tr>
   <tr>
-    <th align="right" rowspan="4">1k</th>
-    <th align="right">1k</th>
+    <td align="right" rowspan="4">1k</td>
+    <td align="right">1k</td>
     <td align="right">0.347</td>
     <td align="right">0.015</td>
     <td align="right">0.000</td>
-    <td align="right">0.015</td>
+    <td align="right"><strong>0.015</strong></td>
     <td align="right">4.00e-15</td>
   </tr>
   <tr>
-    <th align="right">10k</th>
+    <td align="right">10k</td>
     <td align="right">3.223</td>
     <td align="right">0.012</td>
     <td align="right">0.071</td>
-    <td align="right">0.083</td>
+    <td align="right"><strong>0.083</strong></td>
     <td align="right">1.01e-07</td>
   </tr>
   <tr>
-    <th align="right">100k</th>
+    <td align="right">100k</td>
     <td align="right">33.134</td>
     <td align="right">0.012</td>
     <td align="right">0.211</td>
-    <td align="right">0.223</td>
+    <td align="right"><strong>0.223</strong></td>
     <td align="right">8.04e-06</td>
   </tr>
   <tr>
-    <th align="right">1M</th>
+    <td align="right">1M</td>
     <td align="right">320.204</td>
     <td align="right">0.012</td>
     <td align="right">0.538</td>
-    <td align="right">0.550</td>
+    <td align="right"><strong>0.550</strong></td>
     <td align="right">8.04e-06</td>
   </tr>
   <tr>
-    <th align="right" rowspan="4">10k</th>
-    <th align="right">1k</th>
+    <td align="right" rowspan="4">10k</td>
+    <td align="right">1k</td>
     <td align="right">40.199</td>
     <td align="right">0.596</td>
     <td align="right">0.109</td>
-    <td align="right">0.705</td>
+    <td align="right"><strong>0.705</strong></td>
     <td align="right">1.39e-07</td>
   </tr>
   <tr>
-    <th align="right">10k</th>
+    <td align="right">10k</td>
     <td align="right">431.693</td>
     <td align="right">0.595</td>
     <td align="right">0.105</td>
-    <td align="right">0.700</td>
+    <td align="right"><strong>0.700</strong></td>
     <td align="right">3.15e-07</td>
   </tr>
   <tr>
-    <th align="right">100k</th>
+    <td align="right">100k</td>
     <td align="right">–</td>
     <td align="right">0.625</td>
     <td align="right">0.383</td>
-    <td align="right">1.008</td>
+    <td align="right"><strong>1.008</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">1M</th>
+    <td align="right">1M</td>
     <td align="right">–</td>
     <td align="right">0.602</td>
     <td align="right">1.186</td>
-    <td align="right">1.788</td>
+    <td align="right"><strong>1.788</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right" rowspan="4">100k</th>
-    <th align="right">1k</th>
+    <td align="right" rowspan="4">100k</td>
+    <td align="right">1k</td>
     <td align="right">–</td>
     <td align="right">6.717</td>
     <td align="right">1.071</td>
-    <td align="right">7.788</td>
+    <td align="right"><strong>7.788</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">10k</th>
+    <td align="right">10k</td>
     <td align="right">–</td>
     <td align="right">6.607</td>
     <td align="right">1.135</td>
-    <td align="right">7.742</td>
+    <td align="right"><strong>7.742</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">100k</th>
+    <td align="right">100k</td>
     <td align="right">–</td>
     <td align="right">6.628</td>
     <td align="right">1.186</td>
-    <td align="right">7.814</td>
+    <td align="right"><strong>7.814</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">1M</th>
+    <td align="right">1M</td>
     <td align="right">–</td>
     <td align="right">6.606</td>
     <td align="right">3.680</td>
-    <td align="right">10.286</td>
+    <td align="right"><strong>10.286</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right" rowspan="4">1M</th>
-    <th align="right">1k</th>
+    <td align="right" rowspan="4">1M</td>
+    <td align="right">1k</td>
     <td align="right">–</td>
     <td align="right">116.703</td>
     <td align="right">5.588</td>
-    <td align="right">122.291</td>
+    <td align="right"><strong>122.291</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">10k</th>
+    <td align="right">10k</td>
     <td align="right">–</td>
     <td align="right">116.203</td>
     <td align="right">5.937</td>
-    <td align="right">122.140</td>
+    <td align="right"><strong>122.140</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">100k</th>
+    <td align="right">100k</td>
     <td align="right">–</td>
     <td align="right">115.813</td>
     <td align="right">7.363</td>
-    <td align="right">123.176</td>
+    <td align="right"><strong>123.176</strong></td>
     <td align="right">–</td>
   </tr>
   <tr>
-    <th align="right">1M</th>
+    <td align="right">1M</td>
     <td align="right">–</td>
     <td align="right">113.553</td>
     <td align="right">7.044</td>
-    <td align="right">120.597</td>
+    <td align="right"><strong>120.597</strong></td>
     <td align="right">–</td>
   </tr>
 <table>
