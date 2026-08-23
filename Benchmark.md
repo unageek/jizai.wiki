@@ -47,123 +47,123 @@ gstat version: 2.1.6
     <th align="right">10k</th>
     <td align="right">3.223</td>
     <td align="right">0.012</td>
-    <td align="right">0.105</td>
-    <td align="right">0.117</td>
+    <td align="right">0.071</td>
+    <td align="right">0.083</td>
     <td align="right">1.01e-07</td>
   </tr>
   <tr>
     <th align="right">100k</th>
     <td align="right">33.134</td>
     <td align="right">0.012</td>
-    <td align="right">0.238</td>
-    <td align="right">0.250</td>
+    <td align="right">0.211</td>
+    <td align="right">0.223</td>
     <td align="right">8.04e-06</td>
   </tr>
   <tr>
     <th align="right">1M</th>
     <td align="right">320.204</td>
     <td align="right">0.012</td>
-    <td align="right">0.549</td>
-    <td align="right">0.561</td>
+    <td align="right">0.538</td>
+    <td align="right">0.550</td>
     <td align="right">8.04e-06</td>
   </tr>
   <tr>
     <th align="right" rowspan="4">10k</th>
     <th align="right">1k</th>
     <td align="right">40.199</td>
-    <td align="right">0.624</td>
-    <td align="right">0.141</td>
-    <td align="right">0.765</td>
-    <td align="right">1.22e-04</td>
+    <td align="right">0.596</td>
+    <td align="right">0.109</td>
+    <td align="right">0.705</td>
+    <td align="right">1.39e-07</td>
   </tr>
   <tr>
     <th align="right">10k</th>
     <td align="right">431.693</td>
-    <td align="right">0.585</td>
-    <td align="right">0.133</td>
-    <td align="right">0.718</td>
-    <td align="right">1.22e-04</td>
+    <td align="right">0.595</td>
+    <td align="right">0.105</td>
+    <td align="right">0.700</td>
+    <td align="right">3.15e-07</td>
   </tr>
   <tr>
     <th align="right">100k</th>
     <td align="right">–</td>
-    <td align="right">0.630</td>
-    <td align="right">0.410</td>
-    <td align="right">1.040</td>
+    <td align="right">0.625</td>
+    <td align="right">0.383</td>
+    <td align="right">1.008</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">1M</th>
     <td align="right">–</td>
-    <td align="right">0.613</td>
-    <td align="right">1.245</td>
-    <td align="right">1.858</td>
+    <td align="right">0.602</td>
+    <td align="right">1.186</td>
+    <td align="right">1.788</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right" rowspan="4">100k</th>
     <th align="right">1k</th>
     <td align="right">–</td>
-    <td align="right">8.428</td>
-    <td align="right">0.986</td>
-    <td align="right">9.414</td>
+    <td align="right">6.717</td>
+    <td align="right">1.071</td>
+    <td align="right">7.788</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">10k</th>
     <td align="right">–</td>
-    <td align="right">8.455</td>
-    <td align="right">1.136</td>
-    <td align="right">9.591</td>
+    <td align="right">6.607</td>
+    <td align="right">1.135</td>
+    <td align="right">7.742</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">100k</th>
     <td align="right">–</td>
-    <td align="right">8.548</td>
-    <td align="right">1.124</td>
-    <td align="right">9.672</td>
+    <td align="right">6.628</td>
+    <td align="right">1.186</td>
+    <td align="right">7.814</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">1M</th>
     <td align="right">–</td>
-    <td align="right">8.954</td>
-    <td align="right">3.702</td>
-    <td align="right">12.656</td>
+    <td align="right">6.606</td>
+    <td align="right">3.680</td>
+    <td align="right">10.286</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right" rowspan="4">1M</th>
     <th align="right">1k</th>
     <td align="right">–</td>
-    <td align="right">177.914</td>
-    <td align="right">5.476</td>
-    <td align="right">183.390</td>
+    <td align="right">116.703</td>
+    <td align="right">5.588</td>
+    <td align="right">122.291</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">10k</th>
     <td align="right">–</td>
-    <td align="right">175.062</td>
-    <td align="right">5.983</td>
-    <td align="right">181.045</td>
+    <td align="right">116.203</td>
+    <td align="right">5.937</td>
+    <td align="right">122.140</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">100k</th>
     <td align="right">–</td>
-    <td align="right">173.895</td>
-    <td align="right">6.811</td>
-    <td align="right">180.706</td>
+    <td align="right">115.813</td>
+    <td align="right">7.363</td>
+    <td align="right">123.176</td>
     <td align="right">–</td>
   </tr>
   <tr>
     <th align="right">1M</th>
     <td align="right">–</td>
-    <td align="right">187.644</td>
-    <td align="right">7.291</td>
-    <td align="right">194.935</td>
+    <td align="right">113.553</td>
+    <td align="right">7.044</td>
+    <td align="right">120.597</td>
     <td align="right">–</td>
   </tr>
 <table>
