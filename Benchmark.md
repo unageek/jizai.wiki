@@ -9,7 +9,7 @@ August 23, 2026
 <table>
   <tr>
     <th align="center" colspan="2"># of points</th>
-    <th align="center" colspan="4">Timing (s)</th>
+    <th align="center" colspan="4">Kriging prediction time (s)</th>
     <th align="center" rowspan="3">Max |Δpred|</th>
   </tr>
   <tr>
