@@ -21,4 +21,4 @@ git pull --recurse-submodules
 ```
 
 > [!NOTE]
-> If you want to distribute executables on Windows, you need to install the [MSVC runtime library](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) to the target machine and copy the OpenMP runtime library located at `<Visual Studio 2026 Installation Dir>\VC\Redist\MSVC\<MSVC version>\debug_nonredist\x64\Microsoft.VC145.OpenMP.LLVM\libomp140.x86_64.dll` to the same folder as the `.exe`s.
+> If you want to distribute executables on Windows, you need to install the [MSVC runtime library](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) to the target machine and copy the OpenMP runtime library located at `<Visual Studio 2026 installation dir>\VC\Redist\MSVC\<MSVC version>\debug_nonredist\x64\Microsoft.VC145.OpenMP.LLVM\libomp140.x86_64.dll` to the same folder as the `.exe`s.
