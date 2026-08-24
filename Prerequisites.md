@@ -1,9 +1,9 @@
 > [!NOTE]
 > Polatory requires a C++ compiler that supports C++20 and OpenMP 5.0. Clang 17 or later is recommended on all platforms. **Clang 15 and 16 are known to crash** while building Polatory.
 
-## Windows 10/11
+## Windows 11
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/) (Tested with 17.14.13)
+- [Visual Studio 2026](https://visualstudio.microsoft.com/)
 
   Under **Workloads**, select the following item:
 
@@ -19,11 +19,11 @@
 
   - **Compilers, build tools, and runtimes**
 
-    - **C++ Clang Compiler for Windows (19.1.5)**
+    - **C++ Clang Compiler for Windows (&lt;version&gt;)**
 
-## macOS Sequoia
+## macOS Tahoe
 
-- XCode 16
+- XCode 26
 
 - [Homebrew](https://brew.sh/)
 
@@ -33,7 +33,7 @@
   brew install cmake libomp llvm ninja
   ```
 
-## Ubuntu 24.04 LTS
+## Ubuntu 26.04 LTS
 
 - Build tools
 
