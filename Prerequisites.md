@@ -21,9 +21,9 @@
 
     - **C++ Clang Compiler for Windows (&lt;version&gt;)**
 
-## macOS Tahoe
+## macOS 27 Golden Gate
 
-- XCode 26
+- XCode 27
 
 - [Homebrew](https://brew.sh/)
 
