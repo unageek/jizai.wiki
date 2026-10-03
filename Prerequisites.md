@@ -30,7 +30,7 @@
 - Clang and build tools
 
   ```bash
-  brew install cmake libomp llvm ninja
+  brew install cmake llvm ninja
   ```
 
 ## Ubuntu 26.04 LTS
