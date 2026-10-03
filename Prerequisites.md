@@ -40,3 +40,9 @@
   ```bash
   sudo apt install clang cmake curl git libc++-dev libomp-dev ninja-build pkgconf unzip zip
   ```
+
+  For the Python bindings, you also need these:
+
+  ```bash
+  sudo apt install python3-dev python3-venv
+  ```
