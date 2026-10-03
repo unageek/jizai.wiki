@@ -162,7 +162,7 @@ Environment:
 ```
      CPU: 16-core Apple M4 Max
      RAM: 128 GB
-      OS: macOS Golden Gate 27.0
+      OS: macOS 27 Golden Gate
 Polatory: fb58fb9e81ac674f6d8fa2c6ec72a1ce9f9c6898
    Clang: 23.1.1
        R: 4.6.1
