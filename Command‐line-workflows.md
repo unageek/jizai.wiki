@@ -1,3 +1,3 @@
-- [Command-line workflow: surface reconstruction](https://github.com/polatory/polatory/wiki/command%E2%80%90line-workflow:-surface-reconstruction)
-- [Command-line workflow: scattered data interpolation](https://github.com/polatory/polatory/wiki/command%E2%80%90line-workflow:-scattered-data-interpolation)
-- [Command-line workflow: kriging](https://github.com/polatory/polatory/wiki/Command%E2%80%90line-workflow:-kriging)
+- [Command-line workflow: surface reconstruction](https://github.com/unageek/jizai/wiki/command%E2%80%90line-workflow:-surface-reconstruction)
+- [Command-line workflow: scattered data interpolation](https://github.com/unageek/jizai/wiki/command%E2%80%90line-workflow:-scattered-data-interpolation)
+- [Command-line workflow: kriging](https://github.com/unageek/jizai/wiki/Command%E2%80%90line-workflow:-kriging)
