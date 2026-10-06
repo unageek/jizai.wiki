@@ -1,4 +1,4 @@
-Rectangular nodes are subcommands of the program `polatory`.
+Rectangular nodes are subcommands of the program `jizai`.
 
 ```mermaid
 flowchart TD
