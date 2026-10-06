@@ -1,4 +1,4 @@
-Polatory can perform kriging prediction using RBF interpolation, known as _dual kriging_. Dual kriging solves the same problem as kriging but in a far more efficient way, and both methods should produce the same results. Here is the correspondence between the concepts of the both worlds:
+jizai can perform kriging prediction using RBF interpolation, known as _dual kriging_. Dual kriging solves the same problem as kriging but in a far more efficient way, and both methods should produce the same results. Here is the correspondence between the concepts of the both worlds:
 
 | Kriging                                      | RBF interpolation                                               |
 | -------------------------------------------- | --------------------------------------------------------------- |
