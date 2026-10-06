@@ -1,10 +1,10 @@
-First, you need to install [Prerequisites](https://github.com/polatory/polatory/wiki/Prerequisites).
+First, you need to install [Prerequisites](https://github.com/unageek/jizai/wiki/Prerequisites).
 
 ## Clone
 
 ```bash
-git clone --recurse-submodules https://github.com/polatory/polatory.git
-cd polatory
+git clone --recurse-submodules https://github.com/unageek/jizai.git
+cd jizai
 ```
 
 To update an existing repository:
